@@ -432,6 +432,7 @@ namespace Cheat
 
 				bIsIntialized = true;
 			}
+		}
 		else if (FrameWork::Memory::GetProcessPidByName(XorStr(L"FiveM_b3250_GameProcess.exe")) || FrameWork::Memory::GetProcessPidByName(XorStr(L"FiveM_b3250_GTAProcess.exe")))
 		{
 			Pid = FrameWork::Memory::GetProcessPidByName(XorStr(L"FiveM_b3250_GameProcess.exe"));
